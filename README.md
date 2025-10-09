@@ -1,6 +1,18 @@
 # Cross-Lingual Extractive Question Answering with Unanswerable Questions
 
-Official implementation of the paper introducing an enhanced Generalized Cross-Lingual Transfer (G-XLT) task that explicitly handles unanswerable questions in cross-lingual contexts.
+Official implementation of the paper published at *SEM 2025, introducing an enhanced Generalized Cross-Lingual Transfer (G-XLT) task that explicitly handles unanswerable questions in cross-lingual contexts.
+
+## Authors
+
+- **Yuval Gorodissky** - Ben-Gurion University of the Negev (yuvalgor@post.bgu.ac.il)
+- **Elior Sulem** - Ben-Gurion University of the Negev (eliorsu@bgu.ac.il)
+- **Dan Roth** - University of Pennsylvania & Oracle AI (danroth@seas.upenn.edu)
+
+**Affiliations**:
+- Faculty of Computer and Information Science, Institute for Applied AI Research, Ben-Gurion University of the Negev
+- Data Science Research Center, Ben-Gurion University of the Negev
+- Department of Computer and Information Science, University of Pennsylvania
+- Oracle AI
 
 ## Abstract
 
@@ -350,17 +362,15 @@ huggingface-cli login
 
 ## Citation
 
-If you use this code or datasets in your research, please cite:
-
+If you use this code or datasets in your research, please cite our paper published at *SEM 2025:
 ```bibtex
-@article{yourname2024crosslingual,
+@inproceedings{gorodissky2025crosslingual,
   title={Cross-Lingual Extractive Question Answering with Unanswerable Questions},
-  author={Your Name and Collaborators},
-  journal={Conference/Journal Name},
-  year={2024}
+  author={Gorodissky, Yuval and Sulem, Elior and Roth, Dan},
+  booktitle={Proceedings of the 14th Joint Conference on Lexical and Computational Semantics (*SEM 2025)},
+  year={2025}
 }
 ```
-
 ## License
 
 [Add your license here - MIT, Apache 2.0, etc.]
