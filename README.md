@@ -23,32 +23,29 @@ While previous research has primarily focused on scenarios where answers are alw
 
 ## Project Structure
 
-```
 Cross-Lingual-Extractive-Question-Answering-with-Unanswerable-Questions/
-   datasets/                       # Dataset files
-      MiXQuAD/                   # miXQuAD dataset (12 language pairs)
-      MLQA-IDK/                  # MLQA-IDK dataset (7 language pairs)
-      repliQA-Trans/             # Translated repliQA
-      xtreme-up/                 # XTREME-UP SQuAD variants (27 languages)
-   src/                           # Source code
-      preprocessing/             # Data processing and evaluation
-         data_processing.py    # Data loading and prompt construction
-         evaluating.py         # Metrics computation
-         utils.py              # Utility functions
-      prompts/                   # Prompt templates
-         squad.json            # Prompt variants and demonstrations
-         utils.py              # Prompt construction utilities
-      in_context_learning_model.py  # ICL with uncertainty quantification
-      in_context_learning_gpt_4.py  # ICL with GPT-4
-      mT5.py                    # mT5 full fine-tuning
-      LoRa_FT_T5.py             # T5 with LoRA fine-tuning
-      decoder.py                # Decoder-only model fine-tuning
-      run_squad.py              # BERT-style QA training
-   requirements.txt               # Python dependencies
-   .gitignore                    # Git ignore rules
-   README.md                     # This file
-```
-
+├── datasets/
+│   ├── MiXQuAD/
+│   ├── MLQA-IDK/
+│   ├── repliQA-Trans/
+│   └── xtreme-up/
+├── src/
+│   ├── preprocessing/
+│   │   ├── data_processing.py
+│   │   ├── evaluating.py
+│   │   └── utils.py
+│   ├── prompts/
+│   │   ├── squad.json
+│   │   └── utils.py
+│   ├── in_context_learning_model.py
+│   ├── in_context_learning_gpt_4.py
+│   ├── mT5.py
+│   ├── LoRa_FT_T5.py
+│   ├── decoder.py
+│   └── run_squad.py
+├── requirements.txt
+├── .gitignore
+└── README.md
 ## Installation
 
 ### Prerequisites
