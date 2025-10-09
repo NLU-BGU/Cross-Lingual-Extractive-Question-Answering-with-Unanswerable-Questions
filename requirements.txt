@@ -1,0 +1,33 @@
+# Core ML/DL frameworks
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Model training and fine-tuning
+peft>=0.4.0
+bitsandbytes>=0.39.0
+trl>=0.4.0
+
+# Data processing
+datasets>=2.12.0
+numpy>=1.24.0
+
+# Evaluation and utilities
+tqdm>=4.65.0
+scikit-learn>=1.2.0
+
+# Uncertainty estimation
+lm-polygraph
+
+# GPU monitoring and utilities
+GPUtil>=1.4.0
+psutil>=5.9.0
+
+# OpenAI API (for GPT-4 experiments)
+openai>=0.27.0
+python-dotenv>=1.0.0
+
+# Misc
+scipy>=1.10.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
